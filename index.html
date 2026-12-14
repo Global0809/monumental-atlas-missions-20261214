@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>body{background:#03090d;margin:0}#descent{opacity:0;pointer-events:none;position:fixed;inset:0}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03080a">
+<meta name="description" content="Cross the solar system, explore six cities and enter 32 forests on Monumental Streams' interactive Living Atlas.">
+<meta property="og:title" content="Monumental Streams — Living Atlas">
+<meta property="og:description" content="Find an idea in space, meet its counterpart on Earth and turn it into your next project. Created by AICANFEEL.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://global0809.github.io/monumental-atlas-missions-20261214/">
+<meta property="og:image" content="https://global0809.github.io/monumental-atlas-missions-20261214/cosmos-cover.jpg">
+<meta property="og:image:alt" content="Living Atlas, an eclipsed Earth above a tidal field of light">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="AICANFEEL">
+<title>Monumental Streams — Living Atlas · Missions</title>
+<link rel="icon" type="image/svg+xml" href="./mark.svg">
+
+
+  <script type="module" crossorigin src="./assets/index-gcXoRURD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DfapE-9e.css">
+</head>
+<body>
+<main id="app" class="cosmic">
+  <section id="cosmos" data-screen="artifact">
+    <div id="sky"></div>
+    <div id="veil"></div>
+    <div id="orbit-ui"></div>
+    <div id="caption"></div>
+    <button data-go="skip" class="skip">Skip flight ↗</button>
+  </section>
+  <button id="photograph" hidden data-go="photograph">Save frame ↓</button>
+  <button id="returnControls" hidden data-go="hideUI">Show controls ↗</button>
+  <div id="measure"></div>
+  <section id="space" tabindex="0" aria-label="Interactive globe. Drag or use arrow keys to rotate. Scroll, pinch or use plus and minus to zoom. Home to recenter."></section>
+  <div id="loading" role="status"><span id="readiness">Living Atlas</span></div>
+  <div id="vignette"></div>
+  <header id="header"></header>
+  <section id="places"></section>
+  <aside id="preview" aria-label="Selected place"></aside>
+  <div id="toolbar" role="group" aria-label="Globe controls"></div>
+  <footer id="footer"></footer>
+</main>
+<div id="city" hidden></div>
+<svg id="descent" aria-hidden="true" viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice">
+ <filter id="storm" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".015" numOctaves="5" seed="110" />
+ <feColorMatrix values=".65 .3 .07 0 .04   .7 .3 .12 0 .13   .55 .45 .1 0 .23   0 0 0 0 1"/></filter>
+ <rect width="900" height="560" fill="#adc7de" filter="url(#storm)"/>
+</svg>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<dialog id="pop" aria-labelledby="pop-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Living Atlas needs JavaScript to display the interactive Earth.</noscript>
+</body></html>

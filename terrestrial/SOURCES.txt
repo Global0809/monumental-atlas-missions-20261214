@@ -1,0 +1,29 @@
+London street data
+© OpenStreetMap contributors, Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The derived streets.json database is also available under ODbL 1.0.
+Source extract from Geofabrik, Greater London, dated 12 December 2026.
+https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-261212.osm.pbf
+
+The bundled street layer contains 2,984 ways clipped to the central London model. Paths are in whole metres east and south of 51.5074, -0.1278. The first number is a visual width rank, the second a bridge flag. Luminous movement is illustrative and does not track traffic. See geo/ATTRIBUTION.md for the separate footprint layer.
+
+Architecture and time
+Original models by AICANFEEL, placed against OpenStreetMap footprints. The year selector introduces architectural models by the year of a recorded event, above the contemporary street plan. Dates mark individual events. The street layout reflects the modern city. Source links for the dates and descriptions are on each landmark.
+
+Royal Festival Hall
+https://www.southbankcentre.co.uk/about-us/history/
+London Eye
+https://www.londoneye.com/about-us/history/
+Elizabeth Tower
+https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/key-dates-/
+National Gallery
+https://www.nationalgallery.org.uk/research/library-and-archive/research-guides/history-of-the-building
+Somerset House
+https://www.somersethouse.org.uk/about-us/history
+Victoria Tower
+https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/victoria-tower/
+
+Forest practice scenes
+The compositions and avatars are original fictional environments, each seeded by the selected region. Source links for geographical and cultural descriptions appear separately in Atlas.
